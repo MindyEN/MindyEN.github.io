@@ -1,0 +1,13 @@
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background: #fae1dd;
+}
+.memories {
+    
+}
+
+.bruh {
+    transform: rotateY('-30');
+}
